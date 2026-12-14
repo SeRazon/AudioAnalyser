@@ -1,0 +1,280 @@
+/*
+ * Linear / Semi-Dark inspired workstation chrome.
+ * Canvas tokens stay synchronized in ui.Palette.
+ */
+
+.root,
+.workbench {
+    -fx-background-color: #090C10;
+    -fx-font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    -fx-font-size: 12.5px;
+}
+
+.toolbar {
+    -fx-background-color: #11161F;
+    -fx-border-color: rgba(255, 255, 255, 0.07);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 0 14 0 14;
+    -fx-spacing: 8;
+    -fx-min-height: 48px;
+    -fx-alignment: center-left;
+}
+
+.app-title {
+    -fx-text-fill: #E2E8F0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 4 0 2;
+}
+
+.file-name {
+    -fx-text-fill: #8B97A8;
+    -fx-font-size: 12px;
+    -fx-padding: 2 8 2 8;
+    -fx-background-color: rgba(255, 255, 255, 0.035);
+    -fx-background-radius: 6px;
+    -fx-border-color: rgba(255, 255, 255, 0.06);
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+}
+
+.toolbar-group {
+    -fx-background-color: rgba(255, 255, 255, 0.025);
+    -fx-background-radius: 7px;
+    -fx-border-color: rgba(255, 255, 255, 0.065);
+    -fx-border-radius: 7px;
+    -fx-border-width: 1px;
+    -fx-padding: 2 3 2 3;
+    -fx-spacing: 3;
+    -fx-alignment: center-left;
+}
+
+.toolbar .button,
+.toolbar .toggle-button,
+.toolbar .menu-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #CBD5E1;
+    -fx-padding: 3 8 3 8;
+    -fx-font-size: 12px;
+    -fx-min-height: 26px;
+    -fx-pref-height: 26px;
+    -fx-cursor: hand;
+}
+
+.toolbar .button:hover,
+.toolbar .toggle-button:hover,
+.toolbar .menu-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-text-fill: #F8FAFC;
+}
+
+.toolbar .button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.11);
+}
+
+.toolbar .button:disabled {
+    -fx-opacity: 0.36;
+}
+
+.toolbar .open-btn {
+    -fx-background-color: rgba(59, 130, 246, 0.16);
+    -fx-border-color: rgba(59, 130, 246, 0.45);
+    -fx-border-width: 1px;
+    -fx-text-fill: #93C5FD;
+}
+
+.toolbar .open-btn:hover {
+    -fx-background-color: rgba(59, 130, 246, 0.28);
+    -fx-border-color: rgba(96, 165, 250, 0.75);
+    -fx-text-fill: #EFF6FF;
+}
+
+.toolbar .tool-toggle {
+    -fx-background-color: rgba(255, 255, 255, 0.03);
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-width: 1px;
+    -fx-background-radius: 999px;
+    -fx-border-radius: 999px;
+    -fx-text-fill: #94A3B8;
+    -fx-padding: 3 10 3 10;
+}
+
+.toolbar .tool-toggle:selected {
+    -fx-background-color: rgba(59, 130, 246, 0.22);
+    -fx-border-color: rgba(59, 130, 246, 0.85);
+    -fx-text-fill: #BFDBFE;
+}
+
+.toolbar .tool-toggle:selected:hover {
+    -fx-background-color: rgba(59, 130, 246, 0.32);
+}
+
+.toolbar .menu-button > .label {
+    -fx-padding: 0 3 0 0;
+    -fx-text-fill: inherit;
+}
+
+.toolbar .combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.03);
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 12px;
+    -fx-min-height: 26px;
+    -fx-pref-height: 26px;
+}
+
+.toolbar .combo-box:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+}
+
+.toolbar .combo-box > .list-cell {
+    -fx-padding: 2 6 2 8;
+    -fx-text-fill: #CBD5E1;
+}
+
+.toolbar .text-field {
+    -fx-background-color: #090C10;
+    -fx-border-color: rgba(255, 255, 255, 0.10);
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #E2E8F0;
+    -fx-font-family: "Cascadia Mono", "Consolas", monospace;
+    -fx-font-size: 12px;
+    -fx-min-height: 26px;
+    -fx-pref-height: 26px;
+    -fx-padding: 2 6 2 6;
+}
+
+.toolbar .text-field:focused {
+    -fx-border-color: #3B82F6;
+}
+
+.toolbar-label {
+    -fx-text-fill: #6E7B8B;
+    -fx-font-size: 11.5px;
+    -fx-padding: 0 2 0 4;
+}
+
+.panel-card {
+    -fx-background-color: #0E131B;
+    -fx-background-radius: 8px;
+    -fx-border-color: rgba(255, 255, 255, 0.07);
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+
+.marker-inline-editor {
+    -fx-background-color: #161E29;
+    -fx-text-fill: #FCD34D;
+    -fx-border-color: #F59E0B;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-font-size: 11px;
+    -fx-padding: 1 6 1 6;
+}
+
+.transport {
+    -fx-background-color: #11161F;
+    -fx-border-color: rgba(255, 255, 255, 0.07);
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 8 16 8 16;
+    -fx-spacing: 14;
+    -fx-min-height: 54px;
+    -fx-alignment: center-left;
+}
+
+.play-circle-btn {
+    -fx-background-color: #3B82F6;
+    -fx-background-radius: 999px;
+    -fx-border-color: rgba(255, 255, 255, 0.16);
+    -fx-border-radius: 999px;
+    -fx-border-width: 1px;
+    -fx-min-width: 36px;
+    -fx-pref-width: 36px;
+    -fx-max-width: 36px;
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-max-height: 36px;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.play-circle-btn:hover {
+    -fx-background-color: #60A5FA;
+}
+
+.play-circle-btn:pressed {
+    -fx-background-color: #2563EB;
+}
+
+.timecode-box {
+    -fx-alignment: baseline-left;
+    -fx-spacing: 4;
+}
+
+.timecode-current {
+    -fx-font-family: "Cascadia Mono", "Consolas", monospace;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F8FAFC;
+}
+
+.timecode-total {
+    -fx-font-family: "Cascadia Mono", "Consolas", monospace;
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #6E7B8B;
+}
+
+.pill-badge {
+    -fx-background-color: rgba(255, 255, 255, 0.045);
+    -fx-border-color: rgba(255, 255, 255, 0.085);
+    -fx-border-width: 1px;
+    -fx-background-radius: 999px;
+    -fx-border-radius: 999px;
+    -fx-padding: 4 11 4 11;
+    -fx-font-family: "Cascadia Mono", "Consolas", monospace;
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #94A3B8;
+}
+
+.transport-notice {
+    -fx-background-color: rgba(59, 130, 246, 0.14);
+    -fx-border-color: rgba(59, 130, 246, 0.35);
+    -fx-border-width: 1px;
+    -fx-background-radius: 999px;
+    -fx-border-radius: 999px;
+    -fx-padding: 4 11 4 11;
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #93C5FD;
+}
+
+.transport .slider .track {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+    -fx-pref-height: 3px;
+    -fx-background-radius: 2px;
+}
+
+.transport .slider .thumb {
+    -fx-background-color: #E2E8F0;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 6px;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+    -fx-background-radius: 6px;
+}
+
+.transport .slider:hover .thumb {
+    -fx-background-color: #FFFFFF;
+}
+
+.transport .slider:disabled .thumb {
+    -fx-background-color: #475569;
+    -fx-border-color: transparent;
+}
+
